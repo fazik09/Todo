@@ -1,0 +1,6 @@
+@To_Do_Api_HostAddress = http://localhost:5116
+
+GET {{To_Do_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
